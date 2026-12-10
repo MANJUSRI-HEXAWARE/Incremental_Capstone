@@ -1,7 +1,0 @@
-hostname=localhost
-port=1433
-database=EventProDB
-username=
-password=
-driver=ODBC Driver 18 for SQL Server
-trust_server_certificate=yes
